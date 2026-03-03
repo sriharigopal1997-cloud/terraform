@@ -1,0 +1,52 @@
+
+# ==============================
+# Terraform
+# ==============================
+
+# Local terraform working directory
+.terraform/
+
+# Terraform state files (VERY IMPORTANT)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config files
+.terraformrc
+terraform.rc
+
+# Lock file (recommended to KEEP in team projects)
+# Comment this if working in a team
+# .terraform.lock.hcl
+
+# ==============================
+# Variable files (may contain secrets)
+# ==============================
+
+*.tfvars
+*.tfvars.json
+
+# If your file is named tf.vats and contains secrets,
+# add this too:
+tf.vats
+
+# ==============================
+# VS Code
+# ==============================
+
+.vscode/
+
+# ==============================
+# OS files
+# ==============================
+
+.DS_Store
+Thumbs.db
